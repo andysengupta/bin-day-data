@@ -1,0 +1,50 @@
+[
+  {
+    "key": "restmuell",
+    "name": "Restmüll",
+    "gloss": "General waste",
+    "detail": "Anything that cannot be recycled",
+    "color": "#403d3d",
+    "collected": true
+  },
+  {
+    "key": "biomuell",
+    "name": "Biomüll",
+    "gloss": "Food and garden",
+    "detail": "Peelings, leftovers, cut flowers",
+    "color": "#2f6b33",
+    "collected": true
+  },
+  {
+    "key": "papier",
+    "name": "Papiertonne",
+    "gloss": "Paper and card",
+    "detail": "Flattened card and paper — no receipts",
+    "color": "#22497f",
+    "collected": true
+  },
+  {
+    "key": "gelber_sack",
+    "name": "Gelber Sack",
+    "gloss": "Packaging",
+    "detail": "Plastic, cans and cartons — sack or yellow bin",
+    "color": "#d9a900",
+    "collected": true
+  },
+  {
+    "key": "gartenabfall",
+    "name": "Gartenabfall",
+    "gloss": "Garden waste",
+    "detail": "Branches and cuttings, on separate dates",
+    "color": "#7a8c3a",
+    "collected": true
+  },
+  {
+    "key": "glas",
+    "name": "Glas",
+    "gloss": "Drop-off only",
+    "detail": "Take it to a container — there is no kerbside pickup",
+    "color": "#8f8b8b",
+    "collected": false
+  }
+]
