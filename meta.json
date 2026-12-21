@@ -1,13 +1,14 @@
 {
   "city": "Erlangen",
-  "generatedAt": "2026-07-26",
-  "validThrough": "2026-12-31",
+  "generatedAt": "2026-12-21",
+  "validThrough": "2027-12-31",
   "years": [
-    2026
+    2026,
+    2027
   ],
   "source": "https://erlangen.mein-abfallkalender.online/",
   "segmentCount": 1452,
-  "scheduleCount": 312,
+  "scheduleCount": 341,
   "emptySegments": 45,
-  "dateCount": 277
+  "dateCount": 550
 }
